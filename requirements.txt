@@ -1,0 +1,13 @@
+  # Requirements for Neon Color Detection Program
+# Install with: pip install -r requirements.txt
+
+opencv-python>=4.5.0
+numpy>=1.20.0
+
+# Optional for enhanced features
+opencv-contrib-python>=4.5.0  # Additional OpenCV modules
+argparse  # Usually included with Python
+
+# Development/Testing (optional)
+matplotlib>=3.3.0  # For color visualization
+pillow>=8.0.0  # Additional image processing
